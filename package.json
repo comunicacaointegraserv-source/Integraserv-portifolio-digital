@@ -1,0 +1,10 @@
+{
+  "name": "integraserv-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional IntegraServ com painel administrativo e conteúdo salvo na nuvem.",
+  "dependencies": {
+    "@netlify/blobs": "^8.1.0",
+    "@netlify/functions": "^2.8.1"
+  }
+}
