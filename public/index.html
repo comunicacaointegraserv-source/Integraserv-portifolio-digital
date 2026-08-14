@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>IntegraServ — Soluções completas para sua casa, empresa e condomínio</title>
+<meta name="description" content="IntegraServ conecta você a profissionais qualificados para manutenção, reformas e serviços especializados. Elétrica, hidráulica, pintura, construção e muito mais.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='3' y='3' width='26' height='26' rx='7' transform='rotate(12 16 16)' fill='%230A1F3C'/%3E%3Ccircle cx='27' cy='27' r='10' fill='%2312A66E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+
+<noscript>
+  <div style="padding:2rem;text-align:center;font-family:sans-serif;background:#0A1F3C;color:#fff;">
+    Este site precisa de JavaScript habilitado no navegador para funcionar. Por favor, habilite o JavaScript e recarregue a página.
+  </div>
+</noscript>
+
+<div id="preloader" aria-hidden="true">
+  <div class="preloader-mark">
+    <svg viewBox="0 0 40 40" class="preloader-svg"><rect x="3" y="3" width="26" height="26" rx="7" transform="rotate(12 16 16)" fill="#0A1F3C"/><circle cx="27" cy="27" r="10" fill="#12A66E"/></svg>
+  </div>
+</div>
+
+<!-- ============================= SITE PÚBLICO ============================= -->
+<div id="site-view">
+
+  <header id="site-header">
+    <div class="header-inner container">
+      <a href="#inicio" class="logo-wrap" id="logo-home" data-nav-link>
+        <img id="logo-img" class="logo-img hidden" alt="Logotipo IntegraServ">
+        <span id="logo-default" class="logo-default">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" transform="rotate(12 16 16)" fill="var(--navy-800)"/><circle cx="27" cy="27" r="10" fill="var(--green-600)"/></svg>
+          <span class="logo-word">Integra<strong>Serv</strong></span>
+        </span>
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navegação principal">
+        <a href="#inicio" data-nav-link>Início</a>
+        <a href="#quem-somos" data-nav-link>Quem Somos</a>
+        <a href="#servicos" data-nav-link>Serviços</a>
+        <a href="#galeria" data-nav-link>Galeria</a>
+        <a href="#como-trabalhamos" data-nav-link>Como Trabalhamos</a>
+        <a href="#area-atuacao" data-nav-link>Área de Atuação</a>
+        <a href="#depoimentos" data-nav-link>Depoimentos</a>
+        <a href="#contato" data-nav-link>Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <a id="whatsapp-cta-header" class="btn btn-sm btn-primary" href="#" target="_blank" rel="noopener">Fale no WhatsApp</a>
+        <button id="hamburger-btn" class="icon-btn hamburger-btn" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Navegação mobile">
+      <a href="#inicio" data-nav-link>Início</a>
+      <a href="#quem-somos" data-nav-link>Quem Somos</a>
+      <a href="#servicos" data-nav-link>Serviços</a>
+      <a href="#galeria" data-nav-link>Galeria</a>
+      <a href="#como-trabalhamos" data-nav-link>Como Trabalhamos</a>
+      <a href="#area-atuacao" data-nav-link>Área de Atuação</a>
+      <a href="#depoimentos" data-nav-link>Depoimentos</a>
+      <a href="#contato" data-nav-link>Contato</a>
+      <a id="whatsapp-cta-mobile" class="btn btn-primary btn-block" href="#" target="_blank" rel="noopener">Fale no WhatsApp</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="section hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="blueprint-grid"></div>
+        <div class="hero-bg-img" id="hero-bg-img"></div>
+        <div class="hero-bg-overlay"></div>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <span class="eyebrow" id="hero-eyebrow">Catálogo de Serviços · 2026</span>
+          <h1 id="hero-title">Soluções completas para sua casa, empresa e condomínio.</h1>
+          <p id="hero-subtitle" class="hero-sub"></p>
+          <div class="hero-ctas">
+            <a id="hero-whatsapp-btn" class="btn btn-primary btn-lg" href="#" target="_blank" rel="noopener">Solicitar Orçamento</a>
+            <a class="btn btn-outline-light btn-lg" href="#servicos" data-nav-link>Ver Serviços</a>
+          </div>
+        </div>
+
+        <div class="hero-plate reveal" style="--reveal-delay:120ms">
+          <div class="hero-plate-frame">
+            <img id="hero-cover-img" class="hidden" alt="IntegraServ">
+            <div id="hero-cover-fallback" class="hero-cover-fallback">
+              <div class="blueprint-grid blueprint-grid--dense"></div>
+              <svg viewBox="0 0 40 40" class="hero-fallback-mark"><rect x="3" y="3" width="26" height="26" rx="7" transform="rotate(12 16 16)" fill="var(--white)" opacity="0.9"/><circle cx="27" cy="27" r="10" fill="var(--green-500)"/></svg>
+            </div>
+          </div>
+          <span class="plate-tag">Nº 001 · Capa</span>
+        </div>
+      </div>
+
+      <div class="spec-strip container" id="stats-strip"></div>
+      <button class="scroll-cue" id="scroll-cue" aria-label="Rolar para baixo"><span></span></button>
+    </section>
+
+    <!-- QUEM SOMOS -->
+    <section id="quem-somos" class="section section-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Quem Somos</span>
+          <h2>Um único contato para todas as manutenções.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p id="about-text-main" class="lead-text"></p>
+            <div class="about-cards">
+              <div class="about-card">
+                <span class="about-card-label">Missão</span>
+                <p id="about-mission"></p>
+              </div>
+              <div class="about-card">
+                <span class="about-card-label">Visão</span>
+                <p id="about-vision"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-values reveal" style="--reveal-delay:120ms">
+            <span class="about-card-label">Valores</span>
+            <ul id="values-list" class="values-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section section-dark">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Nossos Serviços</span>
+          <h2>Índice completo de especialidades.</h2>
+          <p class="section-sub">Clique em uma categoria para ver a galeria de fotos correspondente.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- GALERIA -->
+    <section id="galeria" class="section section-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Galeria</span>
+          <h2>Trabalhos em detalhe.</h2>
+          <p class="section-sub">Filtre por especialidade e clique em qualquer foto para ampliar.</p>
+        </div>
+
+        <div class="gallery-filters" id="gallery-filters" role="tablist" aria-label="Filtrar galeria por categoria"></div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+        <div class="gallery-empty hidden" id="gallery-empty">Nenhuma foto nesta categoria ainda.</div>
+      </div>
+    </section>
+
+    <!-- COMO TRABALHAMOS -->
+    <section id="como-trabalhamos" class="section section-light-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Como Trabalhamos</span>
+          <h2>Do primeiro contato à garantia.</h2>
+        </div>
+        <div class="process-list" id="process-list"></div>
+      </div>
+    </section>
+
+    <!-- ÁREA DE ATUAÇÃO -->
+    <section id="area-atuacao" class="section section-dark">
+      <div class="container">
+        <div class="coverage-grid">
+          <div class="section-head reveal" style="text-align:left">
+            <span class="eyebrow">Área de Atuação</span>
+            <h2>Onde estamos presentes.</h2>
+            <p id="coverage-text" class="section-sub" style="margin-left:0"></p>
+          </div>
+          <div class="coverage-chips reveal" id="coverage-chips" style="--reveal-delay:120ms"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section id="depoimentos" class="section section-light">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Depoimentos</span>
+          <h2>Quem já contratou, recomenda.</h2>
+        </div>
+
+        <div class="testimonial-carousel reveal">
+          <button class="carousel-arrow carousel-arrow--prev" id="testimonial-prev" aria-label="Depoimento anterior">‹</button>
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" id="testimonial-track"></div>
+          </div>
+          <button class="carousel-arrow carousel-arrow--next" id="testimonial-next" aria-label="Próximo depoimento">›</button>
+        </div>
+        <div class="testimonial-dots" id="testimonial-dots"></div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section section-light-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Contato</span>
+          <h2>Vamos resolver isso juntos.</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <a class="contact-row" id="contact-whatsapp-row" href="#" target="_blank" rel="noopener">
+              <span class="contact-icon">💬</span>
+              <span><strong>WhatsApp</strong><br><span id="contact-whatsapp-text"></span></span>
+            </a>
+            <a class="contact-row" id="contact-phone-row" href="#">
+              <span class="contact-icon">📞</span>
+              <span><strong>Telefone</strong><br><span id="contact-phone-text"></span></span>
+            </a>
+            <a class="contact-row" id="contact-email-row" href="#">
+              <span class="contact-icon">✉️</span>
+              <span><strong>E-mail</strong><br><span id="contact-email-text"></span></span>
+            </a>
+            <a class="contact-row" id="contact-instagram-row" href="#" target="_blank" rel="noopener">
+              <span class="contact-icon">📷</span>
+              <span><strong>Instagram</strong><br><span id="contact-instagram-text"></span></span>
+            </a>
+            <div class="contact-row contact-row--static">
+              <span class="contact-icon">📍</span>
+              <span><strong>Endereço</strong><br><span id="contact-address-text"></span></span>
+            </div>
+            <div class="contact-row contact-row--static">
+              <span class="contact-icon">🕒</span>
+              <span><strong>Horário</strong><br><span id="contact-hours-text"></span></span>
+            </div>
+          </div>
+
+          <div class="contact-form-card reveal" style="--reveal-delay:120ms">
+            <h3>Peça um orçamento sem compromisso</h3>
+            <form id="contact-form">
+              <label>Nome
+                <input type="text" id="cf-name" required placeholder="Seu nome">
+              </label>
+              <label>Telefone / WhatsApp
+                <input type="tel" id="cf-phone" required placeholder="(00) 00000-0000">
+              </label>
+              <label>Serviço de interesse
+                <select id="cf-service"></select>
+              </label>
+              <label>Mensagem
+                <textarea id="cf-message" rows="3" placeholder="Conte um pouco sobre o que você precisa"></textarea>
+              </label>
+              <div class="contact-form-actions">
+                <button type="button" class="btn btn-primary" id="cf-send-whatsapp">Enviar via WhatsApp</button>
+                <button type="button" class="btn btn-outline" id="cf-send-email">Enviar via E-mail</button>
+              </div>
+              <p class="form-hint">Nenhum dado é enviado a servidores — seu app de WhatsApp ou e-mail será aberto com a mensagem pronta.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-default">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" transform="rotate(12 16 16)" fill="#fff"/><circle cx="27" cy="27" r="10" fill="var(--green-500)"/></svg>
+          <span class="logo-word">Integra<strong>Serv</strong></span>
+        </span>
+        <p class="footer-tagline">Manutenção e reformas, do jeito certo.</p>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-col-title">Navegação</span>
+        <a href="#quem-somos" data-nav-link>Quem Somos</a>
+        <a href="#servicos" data-nav-link>Serviços</a>
+        <a href="#galeria" data-nav-link>Galeria</a>
+        <a href="#contato" data-nav-link>Contato</a>
+      </div>
+
+      <div class="footer-links">
+        <span class="footer-col-title">Fale Conosco</span>
+        <a id="footer-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="footer-instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a id="footer-email" href="#">E-mail</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="footer-year"></span> IntegraServ. Todos os direitos reservados.</span>
+      <button id="open-admin-btn" class="admin-entry-link">Área Administrativa</button>
+    </div>
+  </footer>
+
+  <a id="whatsapp-float" class="whatsapp-float" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">💬</a>
+</div><!-- /#site-view -->
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Visualização de foto">
+  <div class="lightbox-topbar">
+    <span class="lightbox-counter" id="lightbox-counter">1 / 1</span>
+    <button id="lightbox-close" class="icon-btn" aria-label="Fechar">✕</button>
+  </div>
+  <div class="lightbox-stage" id="lightbox-stage">
+    <button class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+    <div class="lightbox-image-wrap" id="lightbox-image-wrap">
+      <img id="lightbox-img" alt="">
+    </div>
+    <button class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Próxima foto">›</button>
+  </div>
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<!-- LOGIN DO ADMIN -->
+<div id="admin-login-modal" class="modal hidden">
+  <div class="modal-backdrop" data-close-modal></div>
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Fechar">✕</button>
+    <h3>Área Administrativa</h3>
+    <p class="modal-sub">Digite a senha para gerenciar o catálogo.</p>
+    <form id="admin-login-form">
+      <label>Senha
+        <input type="password" id="admin-password-input" autocomplete="current-password" required>
+      </label>
+      <p class="form-error hidden" id="admin-login-error">Senha incorreta. Tente novamente.</p>
+      <button type="submit" class="btn btn-primary btn-block">Entrar</button>
+    </form>
+    <p class="modal-footnote">As alterações feitas aqui ficam visíveis para todos que acessarem o site.</p>
+  </div>
+</div>
+
+<!-- ============================= PAINEL ADMINISTRATIVO ============================= -->
+<div id="admin-view" class="hidden">
+  <button id="admin-mobile-menu-btn" class="admin-mobile-menu-btn" aria-label="Abrir menu do painel">☰ Menu</button>
+
+  <aside id="admin-sidebar" class="admin-sidebar">
+    <div class="admin-sidebar-head">
+      <span class="logo-default">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="26" height="26" rx="7" transform="rotate(12 16 16)" fill="#fff"/><circle cx="27" cy="27" r="10" fill="var(--green-500)"/></svg>
+        <span class="logo-word">Integra<strong>Serv</strong></span>
+      </span>
+      <span class="admin-sidebar-tag">Painel Administrativo</span>
+    </div>
+
+    <nav class="admin-tabs" aria-label="Seções do painel">
+      <button class="admin-tab-btn is-active" data-tab="dashboard">📊 Visão Geral</button>
+      <button class="admin-tab-btn" data-tab="textos">📝 Textos do Site</button>
+      <button class="admin-tab-btn" data-tab="servicos">🗂️ Serviços</button>
+      <button class="admin-tab-btn" data-tab="fotos">🖼️ Galeria</button>
+      <button class="admin-tab-btn" data-tab="depoimentos">💬 Depoimentos</button>
+      <button class="admin-tab-btn" data-tab="contato">📞 Contato</button>
+      <button class="admin-tab-btn" data-tab="aparencia">🎨 Aparência</button>
+    </nav>
+
+    <div class="admin-sidebar-foot">
+      <span id="admin-save-status" class="admin-save-status">Tudo salvo</span>
+      <button id="admin-view-site-btn" class="btn btn-outline-light btn-block">Ver Site</button>
+      <button id="admin-logout-btn" class="btn btn-ghost-light btn-block">Sair</button>
+    </div>
+  </aside>
+
+  <main id="admin-content" class="admin-content">
+
+    <!-- DASHBOARD -->
+    <section class="admin-tab-panel is-active" data-tab-panel="dashboard">
+      <div class="admin-panel-head">
+        <h2>Visão Geral</h2>
+        <p>Resumo do catálogo — salvo na nuvem e visível para todos os visitantes.</p>
+      </div>
+      <div class="admin-stat-cards">
+        <div class="admin-stat-card"><span id="stat-total-photos">0</span><label>Fotos no total</label></div>
+        <div class="admin-stat-card"><span id="stat-total-services">0</span><label>Serviços</label></div>
+        <div class="admin-stat-card"><span id="stat-total-testimonials">0</span><label>Depoimentos</label></div>
+        <div class="admin-stat-card"><span id="stat-updated">—</span><label>Última atualização</label></div>
+      </div>
+      <div class="admin-tips-card">
+        <h4>Como usar este painel</h4>
+        <ul>
+          <li>Edite qualquer aba e clique em <strong>Salvar</strong> — a mudança aparece na hora para todos os visitantes do link.</li>
+          <li>Fotos e logotipo são enviados diretamente do seu computador ou celular.</li>
+          <li>Mantenha a senha do painel em segredo — quem tiver a senha pode editar o site.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- TEXTOS -->
+    <section class="admin-tab-panel" data-tab-panel="textos">
+      <div class="admin-panel-head">
+        <h2>Textos do Site</h2>
+        <p>Edite os textos principais exibidos no catálogo.</p>
+      </div>
+      <form id="texts-form" class="admin-form">
+        <fieldset>
+          <legend>Tela Inicial</legend>
+          <label>Selo (acima do título)
+            <input type="text" id="txt-eyebrow">
+          </label>
+          <label>Título principal
+            <input type="text" id="txt-title">
+          </label>
+          <label>Texto de apoio
+            <textarea id="txt-subtitle" rows="2"></textarea>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Números em destaque</legend>
+          <div id="stats-editor" class="stats-editor"></div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Quem Somos</legend>
+          <label>Texto principal
+            <textarea id="txt-about" rows="3"></textarea>
+          </label>
+          <label>Missão
+            <textarea id="txt-mission" rows="2"></textarea>
+          </label>
+          <label>Visão
+            <textarea id="txt-vision" rows="2"></textarea>
+          </label>
+          <label>Valores (pressione Enter para adicionar)
+            <div class="chip-editor" id="values-chip-editor">
+              <div class="chip-list" id="values-chip-list"></div>
+              <input type="text" id="values-chip-input" placeholder="Digite um valor e pressione Enter">
+            </div>
+          </label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Como Trabalhamos (etapas)</legend>
+          <div id="process-editor" class="process-editor"></div>
+          <button type="button" class="btn btn-outline btn-sm" id="add-process-step-btn">+ Adicionar Etapa</button>
+        </fieldset>
+
+        <fieldset>
+          <legend>Área de Atuação</legend>
+          <label>Texto de introdução
+            <textarea id="txt-coverage-intro" rows="2"></textarea>
+          </label>
+          <label>Cidades / bairros atendidos (pressione Enter para adicionar)
+            <div class="chip-editor" id="coverage-chip-editor">
+              <div class="chip-list" id="coverage-chip-list"></div>
+              <input type="text" id="coverage-chip-input" placeholder="Digite um local e pressione Enter">
+            </div>
+          </label>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary">Salvar Textos</button>
+      </form>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="admin-tab-panel" data-tab-panel="servicos">
+      <div class="admin-panel-head">
+        <h2>Serviços</h2>
+        <p>Edite as categorias de serviço exibidas no site e na galeria.</p>
+      </div>
+      <div class="category-admin-list" id="service-admin-list"></div>
+      <button class="btn btn-outline" id="add-service-btn">+ Novo Serviço</button>
+    </section>
+
+    <!-- GALERIA -->
+    <section class="admin-tab-panel" data-tab-panel="fotos">
+      <div class="admin-panel-head">
+        <h2>Galeria de Fotos</h2>
+        <p>Adicione fotos dos trabalhos realizados, organizadas por serviço.</p>
+      </div>
+
+      <div class="photo-toolbar">
+        <label class="photo-category-picker">Serviço
+          <select id="photo-category-select"></select>
+        </label>
+        <button class="btn btn-primary" id="add-photos-btn">+ Adicionar Fotos</button>
+        <input type="file" id="photo-file-input" accept="image/*" multiple hidden>
+      </div>
+
+      <div class="upload-progress-wrap hidden" id="upload-progress-wrap">
+        <div class="upload-progress-bar"><div class="upload-progress-fill" id="upload-progress-fill"></div></div>
+        <span id="upload-progress-label">Enviando 0 de 0…</span>
+      </div>
+
+      <div class="admin-photo-grid" id="admin-photo-grid"></div>
+      <div class="admin-empty hidden" id="admin-photo-empty">Nenhuma foto neste serviço ainda. Clique em "Adicionar Fotos" para começar.</div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="admin-tab-panel" data-tab-panel="depoimentos">
+      <div class="admin-panel-head">
+        <h2>Depoimentos</h2>
+        <p>Gerencie os depoimentos exibidos no site.</p>
+      </div>
+      <div class="testimonial-admin-list" id="testimonial-admin-list"></div>
+      <button class="btn btn-outline" id="add-testimonial-btn">+ Novo Depoimento</button>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="admin-tab-panel" data-tab-panel="contato">
+      <div class="admin-panel-head">
+        <h2>Informações de Contato</h2>
+        <p>Estes dados aparecem no cabeçalho, rodapé e seção de contato do site.</p>
+      </div>
+      <form id="contact-form-admin" class="admin-form">
+        <label>WhatsApp (com DDI e DDD, apenas números — ex: 5547999999999)
+          <input type="text" id="ct-whatsapp" placeholder="5547999999999">
+        </label>
+        <label>Telefone para exibição
+          <input type="text" id="ct-phone" placeholder="(47) 99999-9999">
+        </label>
+        <label>Instagram (usuário ou link)
+          <input type="text" id="ct-instagram" placeholder="@integraserv">
+        </label>
+        <label>E-mail
+          <input type="email" id="ct-email" placeholder="contato@integraserv.com.br">
+        </label>
+        <label>Endereço
+          <input type="text" id="ct-address" placeholder="Cidade - UF">
+        </label>
+        <label>Horário de atendimento
+          <input type="text" id="ct-hours" placeholder="Segunda a Sábado, 8h às 18h">
+        </label>
+        <button type="submit" class="btn btn-primary">Salvar Contato</button>
+      </form>
+    </section>
+
+    <!-- APARÊNCIA -->
+    <section class="admin-tab-panel" data-tab-panel="aparencia">
+      <div class="admin-panel-head">
+        <h2>Aparência</h2>
+        <p>Personalize o logotipo e a imagem de capa do site.</p>
+      </div>
+
+      <div class="appearance-block">
+        <h4>Logotipo</h4>
+        <div class="appearance-preview-row">
+          <div class="appearance-preview logo-preview-box" id="logo-preview-box">
+            <img id="logo-preview-img" class="hidden" alt="Prévia do logotipo">
+            <span id="logo-preview-empty">Padrão</span>
+          </div>
+          <div class="appearance-actions">
+            <button class="btn btn-outline btn-sm" id="logo-upload-btn">Enviar novo logotipo</button>
+            <button class="btn btn-ghost btn-sm" id="logo-reset-btn">Restaurar padrão</button>
+            <input type="file" id="logo-file-input" accept="image/*" hidden>
+          </div>
+        </div>
+      </div>
+
+      <div class="appearance-block">
+        <h4>Imagem de Capa (tela inicial)</h4>
+        <div class="appearance-preview-row">
+          <div class="appearance-preview cover-preview-box" id="cover-preview-box">
+            <img id="cover-preview-img" class="hidden" alt="Prévia da capa">
+            <span id="cover-preview-empty">Padrão</span>
+          </div>
+          <div class="appearance-actions">
+            <button class="btn btn-outline btn-sm" id="cover-upload-btn">Enviar nova capa</button>
+            <button class="btn btn-ghost btn-sm" id="cover-reset-btn">Restaurar padrão</button>
+            <input type="file" id="cover-file-input" accept="image/*" hidden>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div><!-- /#admin-view -->
+
+<div id="toast-container" aria-live="polite"></div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
